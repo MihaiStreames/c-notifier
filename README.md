@@ -1,8 +1,9 @@
 # c-notifier
 
-[![License](https://img.shields.io/github/license/MihaiStreames/c-notifier?label=license)](LICENSE)
-
 Small C binary that sends push notifications to [ntfy](https://ntfy.sh) topics from the command line using `libcurl`.
+
+[![C](https://img.shields.io/badge/gnu11-555555?logo=c&logoColor=white)](https://en.cppreference.com/w/c/11)
+[![License](https://img.shields.io/github/license/MihaiStreames/c-notifier?label=license)](LICENSE)
 
 ## Install
 
